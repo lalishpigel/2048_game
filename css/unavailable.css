@@ -1,0 +1,38 @@
+body {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../pic/under constructions.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Remove the img styling as it is no longer needed */
+img {
+    display: none;
+}
+
+header {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    padding: 20px;
+    background-color: #3c1d08;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #8f7a66;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6f4e37;
+}

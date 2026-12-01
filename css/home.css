@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #3c1d08;
+    color: white;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+p {
+    font-size: 1.2em;
+}
+
+.games {
+    margin-top: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px;
+    margin-top: 10%;
+}
+
+.game {
+    width: 300px;
+    text-align: center;
+    margin: 20px;
+}
+
+.game img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(41, 2, 2, 0.449);
+    cursor: pointer;
+}
+
+.game img:hover {
+    box-shadow: 0 8px 16px rgb(3, 167, 38);
+}
+
+.game p {
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+.sign-in,
+.log-in {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #8f7a66;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.sign-in:hover,
+.log-in:hover {
+    background-color: #6f4e37;
+}
+
+.signLog {
+    margin-top: 150px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+
+}
